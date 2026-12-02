@@ -20,6 +20,6 @@ Technology</a> and <a href="https://eup.ethz.ch/">ETH Zurich</a>, where I also c
 
 In my research, I draw on insights from social psychology, geography, and political science to study territorial divisions in European politics. I focus in particular on the urban–rural divide in political behavior, the crisis of trust in left-behind places, and the political consequences of residential mobility.
 
-My work has been published in *Comparative Political Studies*, the *European Journal of Political Research*, the *European Political Science Review*, *European Union Politics*, the *Journal of Elections, Public Opinion and Parties*, the *Journal of European Public Policy*, and *Political Behavior*. 
+My work has been published or conditionally accepted in the *American Political Science Review*, *Comparative Political Studies*, the *European Journal of Political Research*, the *European Political Science Review*, *European Union Politics*, the *Journal of Elections, Public Opinion and Parties*, the *Journal of European Public Policy*, and *Political Behavior*. 
 
 For more information, please explore my website or contact me via <a href="mailto:sven.hegewald@uni-hamburg.de">email</a>.
